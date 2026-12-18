@@ -19,3 +19,4 @@ For me, cybersecurity is not only about implementing
 security controls. It is also about understanding how
 systems communicate, identifying weaknesses, and finding
 practical ways to protect them.
+
